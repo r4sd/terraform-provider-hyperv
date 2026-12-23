@@ -118,7 +118,7 @@ REFUTED)+ 結論**を求める形にする(詳細は §3 の該当項目)。自�
 
 ## リポジトリ運用メモ
 
-- 個人リポ(private)。commit/push/PR 可。merge は原則ユーザー判断を仰ぐ(スコープ確認が要る PR は特に)。
+- 個人リポ(**public**。冒頭の「公開リポジトリ」の注意に従う)。commit/push/PR 可。merge は原則ユーザー判断を仰ぐ(スコープ確認が要る PR は特に)。
 - コミットは Conventional Commits(prefix 英語、説明日本語可)。PR 本文に工数・handoff・memory 等の
   内部メタは書かない(`feedback_pr_no_estimates` (memory))。
 - 実機 acc test の接続: `HYPERV_HOST` / `HYPERV_USER` / `HYPERV_PASSWORD` / `HYPERV_PORT` /
